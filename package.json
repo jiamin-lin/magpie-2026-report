@@ -1,0 +1,23 @@
+{
+  "name": "@jiamin-lin/page-magpie-2026-report",
+  "version": "0.1.0",
+  "description": "A visual Magpie page plugin for a private, offline 2026 AI usage report.",
+  "license": "MIT",
+  "keywords": ["magpie", "magpie-plugin", "magpie-page", "usage", "annual-report"],
+  "files": ["page", "README.md", "LICENSE"],
+  "engines": { "magpie": ">=0.1.3427" },
+  "repository": { "type": "git", "url": "git+https://github.com/jiamin-lin/magpie-2026-report.git" },
+  "magpie": {
+    "summary": {
+      "zh": "离线视觉年报页面，只读取当前 Magpie 的 usage:day 聚合数据。",
+      "en": "An offline visual annual report page that reads only Magpie usage:day aggregates."
+    },
+    "page": {
+      "title": "Magpie 2026 Report",
+      "titles": { "zh": "Magpie 2026 年度报告", "zh-TW": "Magpie 2026 年度報告", "ja": "Magpie 2026 年レポート", "en": "Magpie 2026 Report" },
+      "file": "page/index.html",
+      "icon": "page/assets/magpie-official.png"
+    },
+    "permissions": ["usage:day"]
+  }
+}

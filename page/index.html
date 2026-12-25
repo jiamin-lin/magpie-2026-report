@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Magpie 2026 · AI 使用年报</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <canvas id="motionCanvas" aria-hidden="true"></canvas>
+    <audio id="bgm" preload="auto" loop playsinline aria-label="年度回顾背景音乐" src="assets/magpie-generated-track.wav"></audio>
+    <header class="topbar">
+      <div class="brand"><img src="assets/magpie-official.png" alt="Magpie 官方图标"><div><b>MAGPIE</b><span>2026 · AI 使用年报</span></div></div>
+      <div class="top-actions"><button id="playBtn"><span class="icon">▶</span><span class="btn-label">播放</span></button><button id="soundBtn"><span class="icon">♫</span><span class="btn-label">声效开</span></button><button id="exportBtn" class="export"><span class="icon">↓</span><span class="btn-label">保存卡片</span></button></div>
+    </header>
+    <main class="stage-wrap"><section id="stage" aria-label="Magpie 2026 年度卡片"></section></main>
+    <footer class="bottom"><button id="tocBtn" class="toc-button"><span class="grid-icon">⊞</span><b id="num">01</b><span>/ 09</span><strong id="chapter">开场</strong></button><nav id="dots" aria-label="选择卡片"></nav><div class="pager"><button id="prev" aria-label="上一张">‹</button><button id="next" aria-label="下一张">›</button></div></footer>
+  </div>
+  <dialog id="infoDialog"><form method="dialog"><button aria-label="关闭">×</button></form><div id="infoContent"></div></dialog>
+  <script src="_magpie/bridge.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
