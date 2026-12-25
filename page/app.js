@@ -34,7 +34,7 @@
   const ASSETS=[];
 const fmt=n=>Number(n).toLocaleString('en-US');
 const short=s=>s.slice(5,10).replace('-','.');
-const pct=(n,b=DATA.calls)=>(100*n/b).toFixed(1)+'%';
+const pct=(n,b=DATA.calls)=>b?(100*n/b).toFixed(1)+'%':'0.0%';
 const total=DATA.sums.input_tokens+DATA.sums.output_tokens;
 const active=Object.keys(DATA.days).length;
 const peak=Object.keys(DATA.days).sort((a,b)=>DATA.days[b]-DATA.days[a])[0]||DATA.first||'2026-01-01';
